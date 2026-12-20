@@ -2,6 +2,8 @@
 
 Compare nearby cricket grounds using PM2.5 measurements and explore practice times based on recent hourly averages in India. This version runs locally with Python and React. No AWS account is needed.
 
+**Live demo:** [clearairwindow.vercel.app](https://clearairwindow.vercel.app/)
+
 For the protected AWS demo, see the [deployment guide](deploy/README.md).
 
 ## Start on Windows
